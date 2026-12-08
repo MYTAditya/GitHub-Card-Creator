@@ -68,7 +68,7 @@ GitHub-Card-Creator/
 ├── tailwind.config.js
 ├── postcss.config.js
 ├── tsconfig*.json    # TypeScript configuration
-├── eslint.config.js  # Lint rules
+├── .oxlintrc.json    # Lint rules
 └── package.json
 ```
 
