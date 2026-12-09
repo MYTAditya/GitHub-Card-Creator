@@ -8,17 +8,17 @@ Thanks for your interest in contributing! GitHub Card Creator is a small, commun
 <details>
    <summary><b>Table of Contents</b></summary>
 
-  - [Code of Conduct](#code-of-conduct)
-  - [Getting Started](#getting-started)
-  - [Project Structure](#project-structure)
-  - [Development Workflow](#development-workflow)
-  - [Coding Guidelines](#coding-guidelines)
-  - [Commit Messages](#commit-messages)
-  - [Submitting a Pull Request](#submitting-a-pull-request)
-  - [Reporting Bugs](#reporting-bugs)
-  - [Suggesting Features](#suggesting-features)
-  - [Security Issues](#security-issues)
-  - [License](#license)
+- [Code of Conduct](#code-of-conduct)
+- [Getting Started](#getting-started)
+- [Project Structure](#project-structure)
+- [Development Workflow](#development-workflow)
+- [Coding Guidelines](#coding-guidelines)
+- [Commit Messages](#commit-messages)
+- [Submitting a Pull Request](#submitting-a-pull-request)
+- [Reporting Bugs](#reporting-bugs)
+- [Suggesting Features](#suggesting-features)
+- [Security Issues](#security-issues)
+- [License](#license)
 
 </details>
 
@@ -38,20 +38,25 @@ Be respectful and constructive. Assume good intent, keep discussions focused on 
 
 1. **Fork** the repository on GitHub.
 2. **Clone** your fork locally:
+   
    ```bash
    git clone https://github.com/MYTAditya/GitHub-Card-Creator.git
    cd GitHub-Card-Creator
    ```
 3. **Install dependencies**:
+   
    ```bash
    npm install
    ```
 4. **Start the dev server**:
+   
    ```bash
    npm run dev
    ```
+   
    Vite will print a local URL (typically `http://localhost:5173`) — open it in your browser to see live-reloading changes.
 5. **Build for production** (to sanity-check your changes build cleanly):
+   
    ```bash
    npm run build
    ```
@@ -77,9 +82,11 @@ If you're adding a new card type or preview format, it most likely belongs along
 ## Development Workflow
 
 1. Create a new branch of `master` for your change:
+   
    ```bash
    git checkout -b feature/short-description
    ```
+   
    Use a prefix that describes the change, e.g. `feature/...`, `fix/...`, `docs/...`, `refactor/...`.
 2. Make your changes, testing them locally with `npm run dev`.
 3. Run the linter before committing (see below).
@@ -89,6 +96,7 @@ If you're adding a new card type or preview format, it most likely belongs along
 
 - **Language:** Write new code in TypeScript, and keep type annotations meaningful rather than using `any` as an escape hatch.
 - **Linting:** Run the linter and fix any issues before opening a PR:
+  
   ```bash
   npm run lint
   ```
@@ -111,6 +119,7 @@ Reference related issues where relevant, e.g. `Fixes #12`.
 ## Submitting a Pull Request
 
 1. Push your branch to your fork:
+   
    ```bash
    git push origin feature/short-description
    ```

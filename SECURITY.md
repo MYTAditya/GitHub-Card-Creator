@@ -4,11 +4,11 @@
 
 GitHub Card Creator is a small, actively-maintained client-side tool. There is no long-term support policy for older versions — security attention is focused on the latest code on the `master` branch and the most recent published release, which is also what powers the live deployment at [github-card-creator.vercel.app](https://github-card-creator.vercel.app).
 
-| Version | Supported |
-| --- | --- |
-| Latest release | :white_check_mark: |
+| Version         | Supported          |
+| --------------- | ------------------ |
+| Latest release  | :white_check_mark: |
 | `master` branch | :white_check_mark: |
-| Older releases | :x: |
+| Older releases  | :x:                |
 
 If you're running an older fork or self-hosted copy, please update to the latest `master` before reporting an issue, since it may already be fixed.
 
@@ -53,6 +53,7 @@ GitHub Card Creator is a client-side web app that generates GitHub-style preview
 Since this is a fan-made project and not an official GitHub product, vulnerabilities in GitHub's own platform or APIs should be reported directly to GitHub via their [Security Bug Bounty program](https://bounty.github.com/), not here.
 
 ## Disclaimer
+
 > [!WARNING]
 > This app generates links and preview cards for publicly available GitHub resources (repositories, issues, commits, etc.) based on user input. It does not control, host, or vet the content at those destinations, nor the third-party image service (opengraph.githubassets.com) used to render previews. The maintainer is not liable for any content found at generated or linked URLs, or for any consequences of visiting them.
 

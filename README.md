@@ -19,17 +19,18 @@ GitHub Card Creator is a free online tool for generating GitHub's official-style
 
 > [!NOTE]
 > "GitHub" and the Octocat design are trademarks of GitHub, Inc. This project is an independent, unofficial tool made by Mastered YT Aditya and is not affiliated with, endorsed by, or sponsored by GitHub.
+
 <details>
   <summary><b>Table of Contents</b></summary>
 
-  - [Features](#features)
-  - [Tech Stack](#tech-stack)
-  - [Getting Started](#getting-started)
-  - [Usage](#usage)
-  - [Contributing](#contributing)
-  - [Security](#security)
-  - [License](#license)
-  - [Credits](#credits)
+- [Features](#features)
+- [Tech Stack](#tech-stack)
+- [Getting Started](#getting-started)
+- [Usage](#usage)
+- [Contributing](#contributing)
+- [Security](#security)
+- [License](#license)
+- [Credits](#credits)
 
 </details>
 
@@ -94,22 +95,23 @@ Contributions are welcome! Please see [CONTRIBUTING.md](./CONTRIBUTING.md) for s
 If you discover a security vulnerability, please **do not** open a public issue. See [SECURITY.md](./SECURITY.md) for how to report it responsibly.
 
 ## License
+
 This project is licensed under the [BSD-2-Clause License](./LICENSE). Copyright ©️ 2025-Present, Mastered YT Aditya.
 
 ## Credits
 
 Made with ❤️ by [Mastered YT Aditya](https://github.com/MYTAditya).
 
-| Package Name | Copyright | License |
-| --- | --- | --- |
-| [React](https://react.dev) & [React DOM](https://react.dev) | Meta Platforms, Inc. and affiliates | MIT License |
-| [lucide-react](https://lucide.dev) | 2026 Lucide Icons and Contributors | ISC License |
-| [Feather](https://feathericons.com) (Included in Lucide) | 2013-2023 Cole Bemis | MIT License |
-| [react-icons](https://react-icons.github.io/react-icons) | 2018 kamijin_fanta &lt;kamijin@live.jp&gt; | Custom License |
-| [Vite](https://vitejs.dev) | 2019-present, VoidZero Inc. and Vite contributors | MIT License |
-| [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react) | 2019-present, Yuxi (Evan) You and Vite contributors | MIT License |
-| [TypeScript](https://www.typescriptlang.org) | Microsoft Corporation | Apache License 2.0 |
-| [Oxlint](https://oxc.rs) | 2024-present VoidZero Inc. & Contributors | MIT License |
-| [Tailwind CSS](https://tailwindcss.com) (via `@tailwindcss/postcss`) | Tailwind Labs, Inc. | MIT License |
-| [Autoprefixer](https://github.com/postcss/autoprefixer) | 2013 Andrey Sitnik &lt;andrey@sitnik.es&gt; | MIT License |
-| [@types/react](https://www.npmjs.com/package/@types/react) & [@types/react-dom](https://www.npmjs.com/package/@types/react-dom) (DefinitelyTyped) | Microsoft Corporation | MIT License |
+| Package Name                                                                                                                                      | Copyright                                           | License            |
+| ------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------- | ------------------ |
+| [React](https://react.dev) & [React DOM](https://react.dev)                                                                                       | Meta Platforms, Inc. and affiliates                 | MIT License        |
+| [lucide-react](https://lucide.dev)                                                                                                                | 2026 Lucide Icons and Contributors                  | ISC License        |
+| [Feather](https://feathericons.com) (Included in Lucide)                                                                                          | 2013-2023 Cole Bemis                                | MIT License        |
+| [react-icons](https://react-icons.github.io/react-icons)                                                                                          | 2018 kamijin_fanta &lt;kamijin@live.jp&gt;          | Custom License     |
+| [Vite](https://vitejs.dev)                                                                                                                        | 2019-present, VoidZero Inc. and Vite contributors   | MIT License        |
+| [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react)                                                                               | 2019-present, Yuxi (Evan) You and Vite contributors | MIT License        |
+| [TypeScript](https://www.typescriptlang.org)                                                                                                      | Microsoft Corporation                               | Apache License 2.0 |
+| [Oxlint](https://oxc.rs)                                                                                                                          | 2024-present VoidZero Inc. & Contributors           | MIT License        |
+| [Tailwind CSS](https://tailwindcss.com) (via `@tailwindcss/postcss`)                                                                              | Tailwind Labs, Inc.                                 | MIT License        |
+| [Autoprefixer](https://github.com/postcss/autoprefixer)                                                                                           | 2013 Andrey Sitnik &lt;andrey@sitnik.es&gt;         | MIT License        |
+| [@types/react](https://www.npmjs.com/package/@types/react) & [@types/react-dom](https://www.npmjs.com/package/@types/react-dom) (DefinitelyTyped) | Microsoft Corporation                               | MIT License        |
