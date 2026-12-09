@@ -109,7 +109,7 @@ Made with ❤️ by [Mastered YT Aditya](https://github.com/MYTAditya).
 | [Vite](https://vitejs.dev) | 2019-present, VoidZero Inc. and Vite contributors | MIT License |
 | [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react) | 2019-present, Yuxi (Evan) You and Vite contributors | MIT License |
 | [TypeScript](https://www.typescriptlang.org) | Microsoft Corporation | Apache License 2.0 |
-| [Oxlint](https://oxc.rs) | Boshen and oxc contributors | MIT License |
+| [Oxlint](https://oxc.rs) | 2024-present VoidZero Inc. & Contributors | MIT License |
 | [Tailwind CSS](https://tailwindcss.com) (via `@tailwindcss/postcss`) | Tailwind Labs, Inc. | MIT License |
 | [Autoprefixer](https://github.com/postcss/autoprefixer) | 2013 Andrey Sitnik &lt;andrey@sitnik.es&gt; | MIT License |
 | [@types/react](https://www.npmjs.com/package/@types/react) & [@types/react-dom](https://www.npmjs.com/package/@types/react-dom) (DefinitelyTyped) | Microsoft Corporation | MIT License |
