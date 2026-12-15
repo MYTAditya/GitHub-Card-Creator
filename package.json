@@ -27,6 +27,6 @@
     "autoprefixer": "^10.7.1",
     "oxlint": "^1.97.0",
     "typescript": "^7.0.2",
-    "vite": "^8.4.1"
+    "vite": "^8.4.2"
   }
 }
